@@ -45,6 +45,18 @@ The board is shaped for the 3D-printed case `MULTI-Module_Bangood_4-in-1_Case.st
   This is not yet checked against a real radio.
 - The case still needs an opening for the USB-C connector.
 
+**Fit iteration (branch `bottom-usb-header`):** U3 (USB-C) and H1 are on the bottom
+(`bottom_place.py`, flipped about their own centres). Not re-routed yet. The case floor
+is 3 mm thick and the standoff tops are 2 mm above it, so the board's underside is
+5 mm above the case's outside face.
+
+- H1: the body (13.2 x 2.55 x 5.0 mm) drops into the floor opening (16 x 4.5 mm) and
+  ends flush with the outside face. That leaves 0.13 mm to the end wall of the
+  opening and 0.7 / 1.2 mm to its long sides. The bay pins enter the header from below.
+  The slot is kept for pins that go all the way through.
+- U3: 10.3 mm tall. It needs a hole in the floor (about 4.4 x 10 mm, centred
+  under it) and still stands 5.3 mm proud of the case's outside face.
+
 `case_place.py` moved the rev 2 parts into the case outline. `spread_place.py`
 then spread them for hand soldering: at least 1 mm between courtyards left of the
 module, and U1 moved down to the bottom edge. A few pairs on the USB side are
