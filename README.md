@@ -8,15 +8,15 @@ Hardware rev 2 (KiCad 10, `hardware/kicad/`): schematic reviewed and corrected,
 board re-placed and re-routed from the first EasyEDA layout. Not built or tested
 yet. The EasyEDA originals are kept in `hardware/easyeda-archive/`. No firmware yet.
 
-KiCad 3D renders of rev 2:
+KiCad 3D renders of rev 2 after the USB-C and bay-header realignment (click a render to open it at full size):
 
 | Top, angled | Bottom, angled |
 |---|---|
-| ![Board, 3D top, angled](hardware/kicad/render-angled-top.png) | ![Board, 3D bottom, angled](hardware/kicad/render-angled-bottom.png) |
+| [![Board, 3D top, angled](./hardware/kicad/render-angled-top.png)](./hardware/kicad/render-angled-top.png) | [![Board, 3D bottom, angled](./hardware/kicad/render-angled-bottom.png)](./hardware/kicad/render-angled-bottom.png) |
 
 | Top | Bottom (mirrored, as seen from below) |
 |---|---|
-| ![Board, 3D top](hardware/kicad/render-top.png) | ![Board, 3D bottom](hardware/kicad/render-bottom.png) |
+| [![Board, 3D top](./hardware/kicad/render-top.png)](./hardware/kicad/render-top.png) | [![Board, 3D bottom](./hardware/kicad/render-bottom.png)](./hardware/kicad/render-bottom.png) |
 
 ## Case
 
